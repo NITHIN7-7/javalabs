@@ -1,0 +1,8 @@
+public class helloclass {
+    public static void main (String[] args) {
+               System.out.println("welcome back");
+               system.out.println("It's time for Africa");
+}
+}
+
+             
